@@ -1,5 +1,24 @@
 # 同事AI 订单 CSV 自查
 
+[免费检查订单 CSV](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/tools/order-csv-check?source=github-csv-guide) · [查看六个虚拟岗位](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff) · [Virtual staffing](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff?lang=en)
+
+## 按班试用虚拟员工
+
+如果你正在招人接手每天重复的工作，可以先选一个岗位，拿一小批脱敏任务试两班。主班处理任务，替补沿用同一份记录接班，独立质检员复核后交给你验收。合适再商量每周的固定班次。
+
+| 看岗位交接样例 | 交接内容 | 申请试岗 |
+| --- | --- | --- |
+| [跨境售后分流](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff#ecommerce-support-triage-handover) | 物流异常和缺件工单、英文回复草稿、待审批清单 | [跨境售后分流试岗](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/consult?role=ecommerce-support-triage) |
+| [网页验收](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff#web-qa-handover) | 用测试数据复现问题，交复现步骤、证据和复测结果 | [网页验收试岗](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/consult?role=web-qa) |
+| [短视频剪辑](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff#content-editor-handover) | 交剪辑稿和字幕，按时间码记录改动与待确认项 | [短视频剪辑试岗](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/consult?role=content-editor) |
+| [电商广告设计](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff#ecommerce-ad-design-handover) | 按同一商品的授权原图制作多尺寸广告稿，标明版本 | [电商广告设计试岗](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/consult?role=ecommerce-ad-design) |
+| [双语项目助理](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff#bilingual-project-assistant-handover) | 中英文联络草稿、两地时区排期和下一班待办 | [双语项目助理试岗](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/consult?role=bilingual-project-assistant) |
+| [中英字幕审校](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/staff#bilingual-subtitle-review-handover) | 交校订后的 SRT 和按字幕编号整理的修改说明 | [中英字幕审校试岗](https://sqtlow7jjmgjdgncr4fhmf7pki.srv.us/consult?role=bilingual-subtitle-review) |
+
+例如，售后岗遇到「少发一件」的投诉，先核对出库数量。缺记录就列为待查，下一班接着追踪。是否补发、退款或对外发送，由你指定的人审批。
+
+样例使用自制素材或模拟数据。申请时请留工作联系方式，说明任务量、覆盖时间和验收人，请勿填写客户隐私或账号密码。提交后保存专属工作台链接，双方确认职责、班次和费用后再开班。
+
 ## 店铺订单表一次代查
 
 ¥49 核查一份店铺订单表，按确认的规则找出重复订单编号、缺失字段、金额或退款状态异常，交付带源行号的异常清单和核查报告。接收一份 CSV 或 Excel 的一个工作表，最多 500 行、20 列。样本、核查规则和到账确认后 24 小时内交付。
